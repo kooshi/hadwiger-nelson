@@ -521,6 +521,8 @@ Use it to read statements, not to decide that a module is green.
 - [`BIBLIOGRAPHY.md`](BIBLIOGRAPHY.md) — every cited work, what rests on it, and how much of it was read. Its § E translates
   this project's working terms (for example "usable prime", "local bound", "stable prime", used in `plans/` and in
   docstrings) into the literature's, where the literature has them.
+- [`CITED-BY.md`](CITED-BY.md) — outside work that cites, builds on or mentions this project, with what it takes from us
+  and what we have checked of it.
 - [`ARCHITECTURE.md`](ARCHITECTURE.md) — the module map, checked against the import graph, and § 5, Trust.
 - [`LEAN.md`](LEAN.md) — the repository's Lean conventions: the build, the gate, the kernel's cost model, how outside
   theorems are imported.

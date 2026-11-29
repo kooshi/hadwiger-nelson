@@ -17,8 +17,8 @@ under 80,000 bytes, and the grokkings file (`.claude/skills/grokkings/SKILL.md`)
 `tools/claude_md_fact_audit.py` fails when either is over. A budget is a ceiling, never a licence: one reached is met by moving what a
 session does not need to a file read by address, never by trimming a rule's reasoning. **One home per fact**: numbers, certificates,
 names and addresses in a row of `LEDGER.md` (read by address, never loaded); mechanism and readings in a grokking; a rule's later
-instances in `plans/GROKKING-INSTANCES.md`; a retired grokking in `plans/GROKKINGS-RETIRED.md`; the Lean facts in `LEAN.md`; every other
-mention points. At every filing run `tools/claude_md_fact_audit.py` with `--base <the previous filing>` (nothing lost, across every file
+instances in `plans/GROKKING-INSTANCES.md`; a retired grokking in `plans/GROKKINGS-RETIRED.md`; the Lean facts in `LEAN.md`; outside
+work that references this project in `CITED-BY.md`; every other mention points. At every filing run `tools/claude_md_fact_audit.py` with `--base <the previous filing>` (nothing lost, across every file
 it joins) and `--dupes` (nothing retold). **A paragraph tagged `[PROTECTED — never compress …]` is exempt from every trim (Kooshi,
 2026-09-15): the tag marks reasoning whose loss has already cost hours.**
 
@@ -323,8 +323,8 @@ list so that no mind loads a second identity. Every arrow between lanes passes t
 step numbers.
 
 **One writer per file.** Keryx alone writes this file, `LEDGER.md`, `LEAN.md`, `RUNNING.md`, `.claude/skills/grokkings/SKILL.md`,
-`plans/FRONTIER-STUBS.md`, `plans/GROKKING-INSTANCES.md`, `plans/GROKKINGS-RETIRED.md`, `plans/SEARCH-QUEUE.md`, `BIBLIOGRAPHY.md`, the
-inventories, the claim lists and `plans/STANDING-RULES.md`, filing the lanes' drafts verbatim.
+`plans/FRONTIER-STUBS.md`, `plans/GROKKING-INSTANCES.md`, `plans/GROKKINGS-RETIRED.md`, `plans/SEARCH-QUEUE.md`, `BIBLIOGRAPHY.md`,
+`CITED-BY.md`, the inventories, the claim lists and `plans/STANDING-RULES.md`, filing the lanes' drafts verbatim.
 
 **Never write an open milestone's verdict, route or hunch into the auto-memory**: the harness gives its index to every agent at launch.
 
